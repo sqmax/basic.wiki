@@ -18,7 +18,7 @@ synchronized实现同步的基础是：Java中的每一个对象都可以作为�
 
 下面对第四种情况做一个演示：
 
-```
+```java
 class ServiceObj{
     public void doService() {
         synchronized (ServiceObj.class) {
@@ -70,7 +70,7 @@ Thread-1的业务方法结束
 
 但如果我们把synchronized括号里的内容改一下,变为情况二：
 
-```
+```java
 synchronized (this)
 ```
 输出结果就不同步了，如下：
